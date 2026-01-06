@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TasteBite Restaurant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>TasteBite</h1>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Delicious Food, Made Fresh</h2>
+    <p>Serving happiness on every plate</p>
+    <button onclick="bookTable()">Book a Table</button>
+  </section>
+
+  <section id="menu" class="section">
+    <h3>Our Menu</h3>
+    <div class="cards">
+      <div class="card">Pizza – ₹250</div>
+      <div class="card">Burger – ₹180</div>
+      <div class="card">Pasta – ₹220</div>
+      <div class="card">Biryani – ₹300</div>
+      <div class="card">Dessert – ₹150</div>
+      <div class="card">Drinks – ₹90</div>
+    </div>
+  </section>
+
+  <section id="about" class="section light">
+    <h3>About Us</h3>
+    <p>
+      TasteBite is a modern restaurant offering fresh, high-quality meals
+      prepared by expert chefs in a warm and welcoming environment.
+    </p>
+  </section>
+
+  <section class="section">
+    <h3>Customer Reviews</h3>
+    <blockquote>
+      “Amazing food and great service. Highly recommended!”
+      <span>– Customer</span>
+    </blockquote>
+  </section>
+
+  <section id="contact" class="cta">
+    <h3>Reserve Your Table Now</h3>
+    <p>Open daily from 10 AM to 11 PM</p>
+    <button onclick="bookTable()">Reserve</button>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 TasteBite Restaurant</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
